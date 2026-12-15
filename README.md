@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:6c63ff&height=220&section=header&text=Maulana&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Web3%20Builder%20%7C%20AI%20Agent%20Architect%20%7C%20Security%20Researcher&descSize=17&descAlignY=55&descAlign=50" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=%F0%9F%8C%B4+Building+autonomous+Web3+AI+agents;Open-source+%7C+DeFi+%7C+Security+%7C+Onchain)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=%F0%9F%8C%B4+Building+autonomous+Web3+AI+agents;Open-source+%7C+DeFi+%7C+Security+%7C+Onchain)](https://github.com/ulsreall)
 
 <br/>
 
@@ -18,7 +18,7 @@
 🎯 Role      : Full-Stack Developer · Web3 Builder · Security Researcher
 🏢 Org       : Mancing DAO
 🛠️ Building  : Autonomous AI agents & onchain DApps
-📦 Published : web3-agent-kit (PyPI) — 1,971 tests, 25 modules, 9 chains
+📦 Published : web3-agent-kit (PyPI) — 3,197 tests, 25 modules, 9 chains
 💡 Languages : Python, TypeScript, Rust, Go, Solidity
 🔗 Web3      : EVM, Solana, Base, Celo, Farcaster
 🔍 Security  : Smart Contract Auditing · Bug Bounty · DeFi Security
@@ -65,11 +65,6 @@
 
 <br/><br/>
 
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ulsreall&bg_color=0d1117&color=6C63FF&line=6C63FF&point=ffffff&area_color=6C63FF&area=true&hide_border=true&custom_title=Contribution%20Graph" width="90%" />
-
-<br/><br/>
-
 <!-- Profile Summary Card -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ulsreall&theme=tokyonight&bg_color=0d1117" width="80%" />
 
@@ -81,10 +76,10 @@
 
 <div align="center">
 
-| | | |
-|:---:|:---:|:---:|
-| [**WEB3-AGENT-KIT**](https://github.com/ulsreall/web3-agent-kit) | [**QIE PAY**](https://github.com/ulsreall/qie-pay) |
-| 🐍 Autonomous Web3 AI Agent Framework ⭐ | 💳 Decentralized Payment Gateway on QIE |
+| Project | Description |
+|:---:|:---:|
+| [**WEB3-AGENT-KIT**](https://github.com/ulsreall/web3-agent-kit) | 🐍 Autonomous Web3 AI Agent Framework ⭐ |
+| [**QIE PAY**](https://github.com/ulsreall/qie-pay) | 💳 Decentralized Payment Gateway on QIE |
 
 </div>
 
